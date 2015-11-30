@@ -2,7 +2,7 @@ This plugin implements `IRepository<>` pattern using entity framework (over sql 
 
 To use this plugin
 * Copy the plugin output to `<your_application_folder>\Plugins`
-* Create `App_Data` folder in your application and create `Settings.txt` with the following lines:
+* Create `App_Data` folder in your application and create `Settings.txt`. Set its _Copy to output folder_ property to `Copy always` and add the following lines:
 
     `DataProvider: sqlserver`
 
